@@ -1,0 +1,12 @@
+name: drifter-toolkit
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.12
+  - numpy
+  - xarray
+  - netcdf4
+  - pytest
+  - pip
+  - pip:
+      - -e .
